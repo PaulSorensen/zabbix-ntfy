@@ -101,7 +101,7 @@ zabbix_export:
         Sends Zabbix notifications to a custom ntfy.sh topic.
         Performs priority mapping from {EVENT.SEVERITY}, applies emoji tags, and supports authentication.
         
-        Set 'Send to' in user meda to ntfy topic.
+        Set 'Send to' in user media to ntfy topic.
         If using auth, fill out 'Token' or 'Username' and 'Password' here.
       message_templates:
         - event_source: TRIGGERS
